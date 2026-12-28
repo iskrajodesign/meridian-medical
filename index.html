@@ -132,7 +132,7 @@
   ]
 }
 </script>
-<link rel="preload" as="image" href="assets/hero-room.jpg" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" imagesrcset="assets/hero-room-480.webp 480w, assets/hero-room-800.webp 800w, assets/hero-room-1200.webp 1200w, assets/hero-room.webp 1344w" imagesizes="(min-width:1000px) 710px, 90vw" fetchpriority="high">
 <script>(function(){var d=document.documentElement,f=function(){var y=Math.max(window.pageYOffset||0,d.scrollTop||0,document.body?document.body.scrollTop:0);d.classList.toggle("mm-scrolled",y>24)};document.addEventListener("scroll",f,{passive:true,capture:true});window.addEventListener("load",f);f()})();</script>
 <script>(function(){var K="mm-scroll:"+location.pathname;function y(){return Math.max(window.pageYOffset||0,document.documentElement.scrollTop||0,document.body?document.body.scrollTop:0)}function save(){try{sessionStorage.setItem(K,String(y()))}catch(e){}}addEventListener("pagehide",save);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(a)save();var m=e.target.closest&&e.target.closest(".mm-nav a");if(m){var t=document.querySelector(".mm-nav-toggle");if(t)t.checked=false;if(m.getAttribute("href")==="#"){document.body.scrollTop=0;window.scrollTo(0,0)}}},true);try{history.scrollRestoration="manual"}catch(e){}var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(n&&n.type==="back_forward"&&!location.hash){var t=parseInt(sessionStorage.getItem(K)||"0",10);if(t>0){var c=0,iv=setInterval(function(){c++;var h=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0);if(h>t+200||c>40){document.body.scrollTop=t;window.scrollTo(0,t);clearInterval(iv)}},100)}}})();</script>
 <script>(function(){var norm=function(p){return p.replace(/index\.html$/,"")};
@@ -508,7 +508,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
     <div aria-hidden="true" style="position:absolute;inset:0;z-index:-1;background:transparent"></div>
     <div style="padding:clamp(8px,0.8vw,14px) max(5%,min(8%,calc((100vw - 1000px) * 999)));display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px">
       <a href="#hero" aria-label="ПЗУ Меридијан Медикал, почетна" style="flex:none;display:block;color:#FFFFFF">
-        <img class="mm-logo mm-logo-d" src="assets/logo-mk.png" alt="ПЗУ Меридијан Медикал"><img class="mm-logo mm-logo-w" src="assets/logo-mk-w.png" alt="ПЗУ Меридијан Медикал">
+        <img class="mm-logo mm-logo-d" src="assets/logo-mk-412.webp" srcset="assets/logo-mk-234.webp 234w, assets/logo-mk-412.webp 412w, assets/logo-mk-629.webp 629w" sizes="120px" decoding="async" alt="ПЗУ Меридијан Медикал"><img class="mm-logo mm-logo-w" src="assets/logo-mk-w-412.webp" srcset="assets/logo-mk-w-234.webp 234w, assets/logo-mk-w-412.webp 412w, assets/logo-mk-w-629.webp 629w" sizes="120px" decoding="async" alt="ПЗУ Меридијан Медикал">
       </a>
       <input type="checkbox" id="mm-nav-toggle-home" class="mm-nav-toggle" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
       <label for="mm-nav-toggle-home" class="mm-burger" aria-label="Отвори мени" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
@@ -534,7 +534,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
 
   <section id="hero" data-screen-label="Hero">
     <div class="nx-hero">
-      <div class="nx-hero-ph"><img src="assets/hero-room.jpg" alt="Терапија во ординацијата Меридијан Медикал" fetchpriority="high" decoding="async"></div>
+      <div class="nx-hero-ph"><img src="assets/hero-room.webp" srcset="assets/hero-room-480.webp 480w, assets/hero-room-800.webp 800w, assets/hero-room-1200.webp 1200w, assets/hero-room.webp 1344w" sizes="(min-width:1000px) 710px, 90vw" alt="Терапија во ординацијата Меридијан Медикал" fetchpriority="high" decoding="async"></div>
       <div class="nx-hero-tx">
         <p class="nx-eye">Специјалистичка ординација за физикална терапија и рехабилитација</p>
         <h1>Врвна физикална терапија за живот без болка</h1>
@@ -548,12 +548,12 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
     <div class="nx-wrap">
       <div class="nx-head"><span class="nx-tag">Симптоми</span><h2>Што ве мачи?</h2><p>Кога болката ви го отежнува секојдневието, важно е да го откриете вистинскиот пристап.</p></div>
       <div class="nx-arches">
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-vrat.jpg" alt="Ве боли вратот?" loading="lazy"></span><h3>Ве боли вратот?</h3><p>Тешко да ја вртите главата<br>или чувствувате затегнатост во рамената?</p></a>
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-grb.jpg" alt="Ве боли грбот?" loading="lazy"></span><h3>Ве боли грбот?</h3><p>Ве пресекува во половината<br>или болката се спушта по нозете?</p></a>
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-kolena.jpg" alt="Ве болат колената и зглобовите?" loading="lazy"></span><h3>Ве болат колената и зглобовите?</h3><p>Ви пречат одењето, скалите или станувањето?</p></a>
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-muskuli.jpg" alt="Ве болат мускулите?" loading="lazy"></span><h3>Ве болат мускулите?</h3><p>Чувствувате затегнатост,<br>грчеви или болка при движење?</p></a>
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-trnenje.jpg" alt="Чувствувате трнење?" loading="lazy"></span><h3>Чувствувате трнење?</h3><p>Ви трнат рацете или нозете,<br>чувствувате пецкање или жарење?</p></a>
-        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-povreda.jpg" alt="Тешко се движите по повреда?" loading="lazy"></span><h3>Тешко се движите по повреда?</h3><p>Сѐ уште не сте ја повратиле подвижноста<br>по повреда или операција?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-vrat.webp" srcset="assets/ceka-vrat-360.webp 360w, assets/ceka-vrat.webp 724w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Ве боли вратот?" loading="lazy"></span><h3>Ве боли вратот?</h3><p>Тешко да ја вртите главата<br>или чувствувате затегнатост во рамената?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-grb.webp" srcset="assets/ceka-grb-360.webp 360w, assets/ceka-grb.webp 720w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Ве боли грбот?" loading="lazy"></span><h3>Ве боли грбот?</h3><p>Ве пресекува во половината<br>или болката се спушта по нозете?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-kolena.webp" srcset="assets/ceka-kolena-360.webp 360w, assets/ceka-kolena.webp 720w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Ве болат колената и зглобовите?" loading="lazy"></span><h3>Ве болат колената и зглобовите?</h3><p>Ви пречат одењето, скалите или станувањето?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-muskuli.webp" srcset="assets/ceka-muskuli-360.webp 360w, assets/ceka-muskuli.webp 724w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Ве болат мускулите?" loading="lazy"></span><h3>Ве болат мускулите?</h3><p>Чувствувате затегнатост,<br>грчеви или болка при движење?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-trnenje.webp" srcset="assets/ceka-trnenje-360.webp 360w, assets/ceka-trnenje.webp 720w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Чувствувате трнење?" loading="lazy"></span><h3>Чувствувате трнење?</h3><p>Ви трнат рацете или нозете,<br>чувствувате пецкање или жарење?</p></a>
+        <a class="nx-arch" href="dijagnozi.html"><span class="nx-arch-img"><img src="assets/ceka-povreda.webp" srcset="assets/ceka-povreda-360.webp 360w, assets/ceka-povreda.webp 720w" sizes="(min-width:768px) 342px, 42vw" decoding="async" alt="Тешко се движите по повреда?" loading="lazy"></span><h3>Тешко се движите по повреда?</h3><p>Сѐ уште не сте ја повратиле подвижноста<br>по повреда или операција?</p></a>
       </div>
     </div>
   </section>
@@ -582,7 +582,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       <div class="nx-tc">
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC">
-          <img src="assets/strui.jpg" loading="lazy" decoding="async" alt="Електротерапија на екстремитети" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/strui.webp" srcset="assets/strui-480.webp 480w, assets/strui-800.webp 800w, assets/strui-1200.webp 1200w, assets/strui.webp 1420w" sizes="(min-width:768px) 360px, 90vw" loading="lazy" decoding="async" alt="Електротерапија на екстремитети" style="display:block;width:100%;height:100%;object-fit:cover">
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
           <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#1D4ED8">Електротерапија</h3>
@@ -591,7 +591,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       </article>
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC">
-          <img src="assets/ultrazvuk.jpg" loading="lazy" decoding="async" alt="Сонотерапија на колено" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/ultrazvuk.webp" srcset="assets/ultrazvuk-480.webp 480w, assets/ultrazvuk-800.webp 800w, assets/ultrazvuk.webp 960w" sizes="(min-width:768px) 360px, 90vw" loading="lazy" decoding="async" alt="Сонотерапија на колено" style="display:block;width:100%;height:100%;object-fit:cover">
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
           <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#1D4ED8">Сонотерапија</h3>
@@ -600,7 +600,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       </article>
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC">
-          <img src="assets/laser.jpg" loading="lazy" decoding="async" alt="Ласеротерапија на цервикалниот дел" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%">
+          <img src="assets/laser.webp" srcset="assets/laser-480.webp 480w, assets/laser-800.webp 800w, assets/laser.webp 960w" sizes="(min-width:768px) 360px, 90vw" loading="lazy" decoding="async" alt="Ласеротерапија на цервикалниот дел" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%">
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
           <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#1D4ED8">Ласеротерапија</h3>
@@ -609,8 +609,8 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       </article>
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;display:grid;grid-template-columns:1fr 1fr;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC;gap:1px">
-          <img src="assets/magnet.jpg" loading="lazy" decoding="async" alt="Магнетотерапија на скочен зглоб" style="display:block;width:100%;height:100%;object-fit:cover">
-          <img src="assets/astar-magnet.jpg" loading="lazy" decoding="async" alt="Магнетотерапија на грб и слабини" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/magnet.webp" srcset="assets/magnet-480.webp 480w, assets/magnet-800.webp 800w, assets/magnet.webp 879w" sizes="(min-width:768px) 180px, 45vw" loading="lazy" decoding="async" alt="Магнетотерапија на скочен зглоб" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/astar-magnet.webp" srcset="assets/astar-magnet-480.webp 480w, assets/astar-magnet-800.webp 800w, assets/astar-magnet.webp 1024w" sizes="(min-width:768px) 180px, 45vw" loading="lazy" decoding="async" alt="Магнетотерапија на грб и слабини" style="display:block;width:100%;height:100%;object-fit:cover">
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
           <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#1D4ED8">Магнетотерапија</h3>
@@ -619,7 +619,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       </article>
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC">
-          <img src="assets/vezbi.jpg" loading="lazy" decoding="async" alt="Кинезитерапија, терапевтски вежби" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/vezbi.webp" srcset="assets/vezbi-480.webp 480w, assets/vezbi-800.webp 800w, assets/vezbi-1200.webp 1200w, assets/vezbi.webp 1376w" sizes="(min-width:768px) 360px, 90vw" loading="lazy" decoding="async" alt="Кинезитерапија, терапевтски вежби" style="display:block;width:100%;height:100%;object-fit:cover">
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
           <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#1D4ED8">Кинезитерапија</h3>
@@ -628,7 +628,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       </article>
 <article style="display:flex;flex-direction:column;background:#EFE8DC;border:1px solid #D8CFBE;border-radius:0 0 clamp(40px,5vw,72px) 0;overflow:hidden;transition:all 0.3s ease">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#EFE8DC">
-          <img src="assets/masaza.jpg" loading="lazy" decoding="async" alt="Медицинска масажа на грб" style="display:block;width:100%;height:100%;object-fit:cover">
+          <img src="assets/masaza.webp" srcset="assets/masaza-480.webp 480w, assets/masaza-800.webp 800w, assets/masaza.webp 960w" sizes="(min-width:768px) 360px, 90vw" loading="lazy" decoding="async" alt="Медицинска масажа на грб" style="display:block;width:100%;height:100%;object-fit:cover">
           
         </div>
         <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
@@ -639,12 +639,12 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
 </div>
       <div id="napredni-tretmani" class="nx-head nx-head2"><span class="nx-tag">Напредни методи</span><h3>Специјализирани третмани</h3><p>Применуваме современи методи и персонализиран пристап за секој пациент.</p></div>
       <div class="nx-spec">
-        <a class="nx-sp nx-sp1" href="specijalizirani-tretmani.html#shockwave"><span class="nx-sp-img"><img src="assets/shockwave.png" alt="Shockwave терапија на петица" loading="lazy" decoding="async"><em>Акутна и хронична болка</em></span><h4>Shockwave терапија</h4><p>За лекување на калцификати и воспаленија</p></a>
-        <a class="nx-sp nx-sp2" href="specijalizirani-tretmani.html#kaudalen"><span class="nx-sp-img"><img src="assets/kaudalen.png" alt="Илустрација на каудален блок во лумбалниот 'рбет" loading="lazy" decoding="async"><em>'РБЕТ</em></span><h4>Каудален блок</h4><p>Третман за болка во долниот дел на 'рбетот и во ногата</p></a>
-        <a class="nx-sp nx-sp3" href="specijalizirani-tretmani.html#prp"><span class="nx-sp-img"><img src="assets/injekcii.png" alt="Интраартикуларна инекција во зглоб" loading="lazy" decoding="async"><em>Зглобови</em></span><h4>ПРП третман</h4><p>Регенеративна терапија со сопствена крвна плазма</p></a>
-        <a class="nx-sp nx-sp4" href="specijalizirani-tretmani.html#genikularen"><span class="nx-sp-img"><img src="assets/genikularen-blok.jpg" alt="Геникуларен блок на колено" loading="lazy" decoding="async"><em>Колено</em></span><h4>Геникуларен блок</h4><p>Неоперативен третман на болка во колено</p></a>
-        <a class="nx-sp nx-sp5" href="specijalizirani-tretmani.html#orthotrac"><span class="nx-sp-img"><img src="assets/orthotrac.jpg" alt="Пациентка на Orthotrac Lasedia фотелја" loading="lazy" decoding="async"><em>Врат и грб</em></span><h4>Orthotrac Lasedia</h4><p>Нежно истегнување на вратот и долниот дел од грбот</p></a>
-        <a class="nx-sp nx-sp6" href="specijalizirani-tretmani.html#sis"><span class="nx-sp-img"><img src="assets/sis.jpg" alt="Третман со SIS магнет на грб" loading="lazy" decoding="async"><em>Болка и мускули</em></span><h4>SIS терапија</h4><p>Магнетно поле против болка и за побрзо заздравување</p></a>
+        <a class="nx-sp nx-sp1" href="specijalizirani-tretmani.html#shockwave"><span class="nx-sp-img"><img src="assets/shockwave.webp" alt="Shockwave терапија на петица" loading="lazy" decoding="async"><em>Акутна и хронична болка</em></span><h4>Shockwave терапија</h4><p>За лекување на калцификати и воспаленија</p></a>
+        <a class="nx-sp nx-sp2" href="specijalizirani-tretmani.html#kaudalen"><span class="nx-sp-img"><img src="assets/kaudalen.webp" alt="Илустрација на каудален блок во лумбалниот 'рбет" loading="lazy" decoding="async"><em>'РБЕТ</em></span><h4>Каудален блок</h4><p>Третман за болка во долниот дел на 'рбетот и во ногата</p></a>
+        <a class="nx-sp nx-sp3" href="specijalizirani-tretmani.html#prp"><span class="nx-sp-img"><img src="assets/injekcii.webp" alt="Интраартикуларна инекција во зглоб" loading="lazy" decoding="async"><em>Зглобови</em></span><h4>ПРП третман</h4><p>Регенеративна терапија со сопствена крвна плазма</p></a>
+        <a class="nx-sp nx-sp4" href="specijalizirani-tretmani.html#genikularen"><span class="nx-sp-img"><img src="assets/genikularen-blok.webp" alt="Геникуларен блок на колено" loading="lazy" decoding="async"><em>Колено</em></span><h4>Геникуларен блок</h4><p>Неоперативен третман на болка во колено</p></a>
+        <a class="nx-sp nx-sp5" href="specijalizirani-tretmani.html#orthotrac"><span class="nx-sp-img"><img src="assets/orthotrac.webp" srcset="assets/orthotrac-480.webp 480w, assets/orthotrac-800.webp 800w, assets/orthotrac.webp 1024w" sizes="(min-width:1200px) 400px, 92vw" alt="Пациентка на Orthotrac Lasedia фотелја" loading="lazy" decoding="async"><em>Врат и грб</em></span><h4>Orthotrac Lasedia</h4><p>Нежно истегнување на вратот и долниот дел од грбот</p></a>
+        <a class="nx-sp nx-sp6" href="specijalizirani-tretmani.html#sis"><span class="nx-sp-img"><img src="assets/sis.webp" srcset="assets/sis-480.webp 480w, assets/sis-800.webp 800w, assets/sis.webp 1024w" sizes="(min-width:1200px) 400px, 92vw" alt="Третман со SIS магнет на грб" loading="lazy" decoding="async"><em>Болка и мускули</em></span><h4>SIS терапија</h4><p>Магнетно поле против болка и за побрзо заздравување</p></a>
       </div>
       <div class="nx-cta nx-cta2"><div><h3>Имате прашања или сакате да закажете?</h3><p>Јавете се и дознајте како да го направите првиот чекор.</p></div><a href="tel:+38922033433" class="nx-b1">Контактирајте нѐ по телефон</a></div>
     </div>
@@ -835,7 +835,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
     <div style="background:#0F172A;padding:clamp(48px,6vw,72px) 8% 28px">
       <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">
         <div style="flex:1.4 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px">
-          <div style="width:min(210px,100%)"><img src="assets/logo-mk-w.png" alt="ПЗУ Меридијан Медикал" loading="lazy" style="display:block;width:100%;height:auto"></div>
+          <div style="width:min(210px,100%)"><img src="assets/logo-mk-w-412.webp" srcset="assets/logo-mk-w-234.webp 234w, assets/logo-mk-w-412.webp 412w, assets/logo-mk-w-629.webp 629w" sizes="210px" decoding="async" alt="ПЗУ Меридијан Медикал" loading="lazy" style="display:block;width:100%;height:auto"></div>
         </div>
         <div style="flex:1 1 160px;min-width:160px;display:flex;flex-direction:column;gap:16px">
           <span style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#60A5FA">Страници</span>
