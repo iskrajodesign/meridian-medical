@@ -51,6 +51,7 @@ document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.targe
   ]
 }
 </script>
+<style>@media(min-width:769px){.mm-nav-toggle{display:none}}.mm-nav-toggle:focus-visible+.mm-burger{outline:3px solid #F2C46D;outline-offset:2px}</style>
 </head>
 <body>
 <x-dc>
@@ -154,12 +155,12 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
       <a href="./#hero" aria-label="PZU Meridian Medical, ballina" style="flex:none;display:block;color:#FFFFFF">
         <img src="../assets/logo-sq-w-422.webp" srcset="../assets/logo-sq-w-236.webp 236w, ../assets/logo-sq-w-422.webp 422w, ../assets/logo-sq-w-627.webp 627w" sizes="120px" decoding="async" alt="PZU Meridian Medical" style="display:block;height:clamp(56px,4.8vw,70px);width:auto">
       </a>
-      <input type="checkbox" id="mm-nav-toggle-zanas" class="mm-nav-toggle" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
-      <label for="mm-nav-toggle-zanas" class="mm-burger" aria-label="Hap menunë" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
+      <input type="checkbox" id="mm-nav-toggle-zanas" class="mm-nav-toggle" aria-label="Menyja" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+      <label for="mm-nav-toggle-zanas" class="mm-burger" aria-hidden="true" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
       </label>
       <nav aria-label="Navigimi kryesor" class="mm-nav" style="flex:1 1 320px;min-width:240px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 2px;white-space:normal">
-        <label class="mm-nav-close" for="mm-nav-toggle-zanas" aria-label="Mbyll menunë" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
+        <label class="mm-nav-close" for="mm-nav-toggle-zanas" aria-hidden="true" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
         </label>
         <a href="./" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Ballina</a>
@@ -175,6 +176,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
       <a href="./#kontakt" class="mm-cta" style="flex:none;display:inline-flex;align-items:center;justify-content:center;padding:clamp(9px,0.7vw,13px) clamp(14px,1.3vw,24px);background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,16px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:all 0.25s ease" style-hover="background:#334155;border-color:#475569;color:#FFFFFF">Rezervoni vizitë</a>
     </div>
   </header>
+  <main id="main-content">
 
   <section data-screen-label="Intro" style="background:#0F2A5C;padding:calc(clamp(56px,7.5vw,108px) + clamp(36px,4.5vw,72px)) 8% calc(clamp(40px,5vw,64px) + clamp(36px,4.5vw,72px)) 8%">
     <nav aria-label="Shtegu i navigimit" style="display:flex;align-items:center;gap:8px;margin-bottom:clamp(32px,4vw,56px);font-size:14px;letter-spacing:0.04em;color:#8B9BB4">
@@ -234,6 +236,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
     </div>
   </section>
 
+  </main>
   <footer data-screen-label="Footer" style="background:#0F172A;padding:clamp(48px,6vw,72px) 8% 28px">
     <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">
       <div style="flex:1.4 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px">

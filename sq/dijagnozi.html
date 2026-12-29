@@ -51,6 +51,7 @@ document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.targe
   ]
 }
 </script>
+<style>@media(min-width:769px){.mm-nav-toggle{display:none}}.mm-nav-toggle:focus-visible+.mm-burger{outline:3px solid #F2C46D;outline-offset:2px}</style>
 </head>
 <body>
 <x-dc>
@@ -148,12 +149,12 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
         <a href="./#hero" aria-label="PZU Meridian Medical, ballina" style="flex:none;display:block;color:#FFFFFF">
           <img src="../assets/logo-sq-w-422.webp" srcset="../assets/logo-sq-w-236.webp 236w, ../assets/logo-sq-w-422.webp 422w, ../assets/logo-sq-w-627.webp 627w" sizes="120px" decoding="async" alt="PZU Meridian Medical" style="display:block;height:clamp(56px,4.8vw,70px);width:auto">
         </a>
-        <input type="checkbox" id="mm-nav-toggle-dijagnozi" class="mm-nav-toggle" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
-        <label for="mm-nav-toggle-dijagnozi" class="mm-burger" aria-label="Hap menunë" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
+        <input type="checkbox" id="mm-nav-toggle-dijagnozi" class="mm-nav-toggle" aria-label="Menyja" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+        <label for="mm-nav-toggle-dijagnozi" class="mm-burger" aria-hidden="true" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </label>
         <nav aria-label="Navigimi kryesor" class="mm-nav" style="flex:1 1 320px;min-width:240px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 2px;white-space:normal">
-          <label class="mm-nav-close" for="mm-nav-toggle-dijagnozi" aria-label="Mbyll menunë" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
+          <label class="mm-nav-close" for="mm-nav-toggle-dijagnozi" aria-hidden="true" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
           </label>
           <a href="./" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Ballina</a>
@@ -169,6 +170,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
       <a href="./#kontakt" class="mm-cta" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 clamp(14px,1.3vw,24px);background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,16px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:all 0.25s ease" style-hover="background:#334155;border-color:#475569;color:#FFFFFF">Rezervoni vizitë</a>
       </div>
   </header>
+  <main id="main-content">
   <section data-screen-label="Page header" style="position:relative;background:#0F2A5C">
     <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 0%,rgba(37,99,235,0.2) 0%,rgba(37,99,235,0) 70%)"></div>
     <div style="position:relative;padding:clamp(40px,5vw,72px) 8% clamp(40px,4.5vw,64px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px">
@@ -191,7 +193,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum0 }};transition:color 0.25s ease">1</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx0 }};transition:color 0.25s ease;text-wrap:balance">Sëmundjet e shtyllës kurrizore</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">4 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">4 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr0 }};transform:translateX({{ tAx0 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -199,7 +201,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum1 }};transition:color 0.25s ease">2</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx1 }};transition:color 0.25s ease;text-wrap:balance">Sëmundjet neurologjike</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">6 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">6 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr1 }};transform:translateX({{ tAx1 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -207,7 +209,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum2 }};transition:color 0.25s ease">3</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx2 }};transition:color 0.25s ease;text-wrap:balance">Sëmundjet degjenerative të nyjeve</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">3 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">3 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr2 }};transform:translateX({{ tAx2 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -215,7 +217,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum3 }};transition:color 0.25s ease">4</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx3 }};transition:color 0.25s ease;text-wrap:balance">Reumatizmi jashtënyjor</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">7 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">7 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr3 }};transform:translateX({{ tAx3 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -223,7 +225,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum4 }};transition:color 0.25s ease">5</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx4 }};transition:color 0.25s ease;text-wrap:balance">Çrregullimet ortopedike</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">4 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">4 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr4 }};transform:translateX({{ tAx4 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -231,7 +233,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum5 }};transition:color 0.25s ease">6</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx5 }};transition:color 0.25s ease;text-wrap:balance">Terapia fizike në traumatologji dhe kirurgji</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">5 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">5 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr5 }};transform:translateX({{ tAx5 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -239,7 +241,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
             <span style="flex:none;width:28px;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:{{ tNum6 }};transition:color 0.25s ease">7</span>
             <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(15px,1.15vw,18px);line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:{{ tTx6 }};transition:color 0.25s ease;text-wrap:balance">Terapia fizike për sëmundjet reumatizmale</span>
-              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">3 diagnoza</span>
+              <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#4A566F">3 diagnoza</span>
             </span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14264F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;opacity:{{ tAr6 }};transform:translateX({{ tAx6 }}px);transition:all 0.25s ease"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
@@ -365,7 +367,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">1</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Sëmundjet e shtyllës kurrizore</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">4 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">4 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot0 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -387,7 +389,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">2</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Sëmundjet neurologjike</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">6 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">6 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot1 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -411,7 +413,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">3</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Sëmundjet degjenerative të nyjeve</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">3 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">3 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot2 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -432,7 +434,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">4</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Reumatizmi jashtënyjor</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">7 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">7 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot3 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -457,7 +459,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">5</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Çrregullimet ortopedike</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">4 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">4 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot4 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -479,7 +481,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">6</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Terapia fizike në traumatologji dhe kirurgji</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">5 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">5 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot5 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -502,7 +504,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
               <span style="flex:none;font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#60A5FA">7</span>
               <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px">
                 <span style="font-family:'Oswald',sans-serif;font-size:18px;line-height:1.25;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;color:#FFFFFF;overflow-wrap:break-word">Terapia fizike për sëmundjet reumatizmale</span>
-                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#5B6780">3 diagnoza</span>
+                <span style="font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#AAB6CC">3 diagnoza</span>
               </span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transform:rotate({{ rot6 }}deg);transition:transform 0.35s ease"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
@@ -531,6 +533,7 @@ section[data-screen-label="Intro"]{padding-bottom:clamp(72px,8vw,120px) !importa
     </div>
   </section>
 
+  </main>
   <footer data-screen-label="Footer" style="position:relative;z-index:3;margin-top:clamp(-64px,-5vw,-32px);background:#1E4E8C;clip-path:polygon(0 clamp(32px,5vw,64px),100% 0,100% 100%,0 100%);padding-top:clamp(40px,6vw,76px)">
     <div style="background:#0F172A;padding:clamp(48px,6vw,72px) 8% 28px">
       <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">

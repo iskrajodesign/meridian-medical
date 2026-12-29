@@ -152,6 +152,7 @@ o.addEventListener("click",function(e){if(e.target===o||e.target.className==="mm
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";if(h.slice(-8)!=="#kontakt"||a.hasAttribute("data-scroll"))return;ev.preventDefault();ev.stopImmediatePropagation();var t=document.querySelector(".mm-nav-toggle");if(t)t.checked=false;open()},true)})();</script>
 
 <script src="../support.js"></script>
+<style>@media(min-width:769px){.mm-nav-toggle{display:none}}.mm-nav-toggle:focus-visible+.mm-burger{outline:3px solid #F2C46D;outline-offset:2px}</style>
 </head>
 <body>
 <x-dc>
@@ -365,7 +366,7 @@ html:not(.mm-scrolled) .mm-burger{border-color:rgba(255,255,255,.5) !important}h
 .nx-head h2{margin:0 0 14px;font-size:clamp(30px,3.6vw,52px);line-height:1.1}
 .nx-head p{margin:0;font-size:clamp(16px,1.3vw,20px);line-height:1.55;opacity:.85}
 .nx-head2{margin-top:clamp(64px,7vw,110px)}.nx-head2 h3{margin:0 0 12px;font-size:clamp(26px,3vw,42px);line-height:1.12}
-.nx-tag{display:block;margin:0 0 12px;padding:0;background:none;border-radius:0;color:#3F73C4;font:600 16px/1.3 'Onest',sans-serif;letter-spacing:.02em}
+.nx-tag{display:block;margin:0 0 12px;padding:0;background:none;border-radius:0;color:#3466B2;font:600 16px/1.3 'Onest',sans-serif;letter-spacing:.02em}
 #hero .nx-eye,#uslugi .nx-tag,#faq .nx-tag,#kontakt .nx-tag{color:#8DB8FF}
 /* hero */
 .nx-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,88px)}
@@ -510,12 +511,12 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       <a href="#hero" aria-label="PZU Meridian Medical, ballina" style="flex:none;display:block;color:#FFFFFF">
         <img class="mm-logo mm-logo-d" src="../assets/logo-sq-422.webp" srcset="../assets/logo-sq-236.webp 236w, ../assets/logo-sq-422.webp 422w, ../assets/logo-sq-627.webp 627w" sizes="120px" decoding="async" alt="PZU Meridian Medical"><img class="mm-logo mm-logo-w" src="../assets/logo-sq-w-422.webp" srcset="../assets/logo-sq-w-236.webp 236w, ../assets/logo-sq-w-422.webp 422w, ../assets/logo-sq-w-627.webp 627w" sizes="120px" decoding="async" alt="PZU Meridian Medical">
       </a>
-      <input type="checkbox" id="mm-nav-toggle-home" class="mm-nav-toggle" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
-      <label for="mm-nav-toggle-home" class="mm-burger" aria-label="Hap menunë" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
+      <input type="checkbox" id="mm-nav-toggle-home" class="mm-nav-toggle" aria-label="Menyja" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+      <label for="mm-nav-toggle-home" class="mm-burger" aria-hidden="true" style="flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer;order:3">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
       </label>
       <nav aria-label="Navigimi kryesor" class="mm-nav" style="flex:1 1 320px;min-width:240px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 2px;white-space:normal">
-        <label class="mm-nav-close" for="mm-nav-toggle-home" aria-label="Mbyll menunë" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
+        <label class="mm-nav-close" for="mm-nav-toggle-home" aria-hidden="true" style="width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,0.35);border-radius:4px;cursor:pointer">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
         </label>
         <a href="#" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#93C5FD;border-bottom:2px solid #60A5FA">Ballina</a>
@@ -531,6 +532,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
       <a href="#kontakt" class="mm-cta" style="flex:none;display:inline-flex;align-items:center;justify-content:center;padding:clamp(9px,0.7vw,13px) clamp(14px,1.3vw,24px);background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,16px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:all 0.25s ease" style-hover="background:#334155;border-color:#475569;color:#FFFFFF">Rezervoni vizitë</a>
     </div>
   </header>
+  <main id="main-content">
 
   <section id="hero" data-screen-label="Hero">
     <div class="nx-hero">
@@ -831,6 +833,7 @@ h2.nx-tag{font:600 16px/1.3 'Onest',sans-serif !important;letter-spacing:.02em !
     </div>
   </section>
 
+  </main>
   <footer data-screen-label="Footer" style="position:relative;z-index:3;margin-top:clamp(-64px,-5vw,-32px);background:#1E4E8C;clip-path:polygon(0 clamp(32px,5vw,64px),100% 0,100% 100%,0 100%);padding-top:clamp(40px,6vw,76px)">
     <div style="background:#0F172A;padding:clamp(48px,6vw,72px) 8% 28px">
       <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">
